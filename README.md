@@ -1,5 +1,4 @@
 # ☁️ AWS AI Image Recognition System ☁️
-#Lamba function is currently undergoing debugging for Bedrock API. Currently troubleshooting, sorry for the inconvienence. 
 ---
 This project is built on fully serverless architecture, and leverages Amazon Rekognition to analyze images and identify objects, scenes, and concepts. The detected results are then sent to Amazon Bedrock (Titan model), which generates a clear, human readable summary. The frontend enables users to upload images and instantly receive AI generated descriptions.
 
